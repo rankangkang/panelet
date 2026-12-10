@@ -12,7 +12,7 @@
 <p align="center">macOS 14 or later · <a href="LICENSE">AGPL-3.0-only</a></p>
 
 <p align="center">
-  <a href="#installation"><strong>Install from source</strong></a> ·
+  <a href="https://github.com/rankangkang/panelet/releases/latest"><strong>Download for macOS</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#troubleshooting">Get help</a> ·
   <a href="README.zh-CN.md">简体中文</a>
@@ -28,7 +28,13 @@ I use two portrait monitors to read code. As I opened more projects, I found mys
 
 ## Installation
 
-Build from source to try Panelet today. The first prebuilt installer is planned for [GitHub Releases](https://github.com/rankangkang/panelet/releases).
+Download the universal `.dmg` from [GitHub Releases](https://github.com/rankangkang/panelet/releases/latest). It supports Apple Silicon and Intel Macs running macOS 14 or later.
+
+Open the disk image, drag **Panelet.app** to **Applications**, then open it from there. To update, first choose **Quit Panelet** from the menu bar and follow the prompts to restore any active splits, then replace the app in Applications.
+
+If you previously built Panelet from source, macOS may ask you to grant Screen Recording and Accessibility again when switching to the official build.
+
+### Build from source
 
 You'll need Xcode or Xcode Command Line Tools, Python 3, and a code-signing identity in your Keychain.
 

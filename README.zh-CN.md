@@ -12,7 +12,7 @@
 <p align="center">macOS 14 或更高版本 · <a href="LICENSE">AGPL-3.0-only</a></p>
 
 <p align="center">
-  <a href="#安装"><strong>从源码安装</strong></a> ·
+  <a href="https://github.com/rankangkang/panelet/releases/latest"><strong>下载 macOS 版</strong></a> ·
   <a href="#快速上手">快速上手</a> ·
   <a href="#遇到问题">获取帮助</a> ·
   <a href="README.md">English</a>
@@ -28,7 +28,13 @@
 
 ## 安装
 
-目前可以从源码安装 Panelet。首个预编译安装包计划发布在 [GitHub Releases](https://github.com/rankangkang/panelet/releases)。
+从 [GitHub Releases](https://github.com/rankangkang/panelet/releases/latest) 下载通用版 `.dmg`，支持 macOS 14 或以上的 Apple Silicon 和 Intel Mac。
+
+打开磁盘映像，将 **Panelet.app** 拖到 **Applications（应用程序）**，再从应用程序目录打开。更新前先从菜单栏选择「退出 Panelet」，按提示恢复活动分屏，再替换应用程序目录中的旧版本。
+
+如果之前从源码构建过 Panelet，切换到官方安装包后，macOS 可能要求重新授予屏幕录制和辅助功能权限。
+
+### 从源码构建
 
 构建需要 Xcode 或 Xcode Command Line Tools、Python 3，以及钥匙串中的代码签名身份。
 
